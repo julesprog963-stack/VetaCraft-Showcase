@@ -43,15 +43,17 @@ Capturas directas del editor (diseño manual, generación asistida con Cizar y r
 
 ## Vídeos demostrativos
 
-Grabaciones reales del funcionamiento de VetaCraft y Cizar:
+Haz clic en cualquier miniatura para ver la grabación real en YouTube:
 
-| Demostración | Descripción | Vídeo |
-| --- | --- | --- |
-| **Cocina lineal con Cizar** | Generación asistida por IA de una cocina completa editable | [Ver vídeo (1.6 MB)](media/videos/01-cocina-lineal-cizar.mp4) |
-| **Mesa de póker con Cizar** | Geometría compleja con curvas y ajustes guiados | [Ver vídeo (1.6 MB)](media/videos/02-mesa-poker-cizar.mp4) |
-| **Banco de jardín con corrección** | Borrador inicial y refinamiento paso a paso | [Ver vídeo (1.5 MB)](media/videos/03-banco-jardin-cizar.mp4) |
-| **Cocina Alba 300 desde cero** | Flujo guiado completo para una cocina de 300 cm | [Ver vídeo (2.7 MB)](media/videos/04-cocina-alba-desde-cero.mp4) |
-| **Cocina manual desde cero** | Modelado manual pieza por pieza sin IA | [Ver vídeo (5.4 MB)](media/videos/05-cocina-manual-desde-cero.mp4) |
+| Cocina lineal con Cizar | Mesa de póker con Cizar | Banco de jardín con Cizar |
+| :---: | :---: | :---: |
+| [![▶ Cocina lineal con Cizar](https://img.youtube.com/vi/1X-A5eVBNQ4/hqdefault.jpg)](https://youtu.be/1X-A5eVBNQ4) | [![▶ Mesa de póker con Cizar](https://img.youtube.com/vi/mtXaS3KsvoA/hqdefault.jpg)](https://youtu.be/mtXaS3KsvoA) | [![▶ Banco de jardín con Cizar](https://img.youtube.com/vi/y-w4qc5uDyA/hqdefault.jpg)](https://youtu.be/y-w4qc5uDyA) |
+| [▶ Ver en YouTube](https://youtu.be/1X-A5eVBNQ4) · Generación asistida de una cocina editable | [▶ Ver en YouTube](https://youtu.be/mtXaS3KsvoA) · Geometría compleja con curvas y ajustes | [▶ Ver en YouTube](https://youtu.be/y-w4qc5uDyA) · Borrador inicial y refinamiento guiado |
+
+| Cocina Alba 300 desde cero | Cocina manual desde cero |
+| :---: | :---: |
+| [![▶ Cocina Alba 300 desde cero](https://img.youtube.com/vi/-CQeow-SVf4/hqdefault.jpg)](https://youtu.be/-CQeow-SVf4) | [![▶ Cocina manual desde cero](https://img.youtube.com/vi/0oTA19y4aQA/hqdefault.jpg)](https://youtu.be/0oTA19y4aQA) |
+| [▶ Ver en YouTube](https://youtu.be/-CQeow-SVf4) · Flujo guiado completo para cocina de 300 cm | [▶ Ver en YouTube](https://youtu.be/0oTA19y4aQA) · Modelado manual pieza por pieza sin IA |
 
 ---
 
