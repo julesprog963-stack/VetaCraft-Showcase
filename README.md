@@ -63,9 +63,9 @@ VetaCraft comparte un mismo núcleo de editor 3D (React + Three.js + TypeScript)
 
 | Plataforma | Acceso | Almacenamiento y Cizar |
 | --- | --- | --- |
+| **PC escritorio (v0.1.0)** | [Release v0.1.0](https://github.com/julesprog963-stack/VetaCraft-Showcase/releases/tag/v0.1.0) ([Windows `.exe`](https://github.com/julesprog963-stack/VetaCraft-Showcase/releases/download/v0.1.0/VetaCraft-0.1.0-win-x64.exe) · [Linux `.AppImage`](https://github.com/julesprog963-stack/VetaCraft-Showcase/releases/download/v0.1.0/VetaCraft-0.1.0-linux-x86_64.AppImage) · [Linux `.deb`](https://github.com/julesprog963-stack/VetaCraft-Showcase/releases/download/v0.1.0/VetaCraft-0.1.0-linux-amd64.deb) · [macOS `.dmg`](https://github.com/julesprog963-stack/VetaCraft-Showcase/releases/download/v0.1.0/VetaCraft-0.1.0-mac-arm64.dmg)) | App empaquetada sin código fuente; SQLite local + **ChatGPT (OAuth)** y **Servidores API compatibles con OpenAI**. |
 | **Web** | [veta-craft.vercel.app](https://veta-craft.vercel.app/) | Cuentas y proyectos en Supabase; Cizar con clave personal de Gemini cifrada en servidor. |
 | **Android** | APK instalable desde la landing | Capacitor + almacenamiento nativo protegido; edición y réplica de muebles desde el teléfono. |
-| **PC local** | Instalador de escritorio en preparación | SQLite local; Cizar con **ChatGPT (OAuth)** y **Servidores API compatibles con OpenAI** (OmniRoute, Ollama, gateways locales). |
 
 ---
 
